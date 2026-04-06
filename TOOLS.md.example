@@ -1,0 +1,15 @@
+# TOOLS.md
+
+Document local environment facts here.
+
+## Servers
+- <SERVER_NAME>: <HOST / PURPOSE>
+
+## Channels
+- <CHANNEL>: <DETAILS>
+
+## Cron Jobs
+- <JOB_NAME>: <WHAT IT DOES>
+
+## Notes
+- <IMPORTANT_LOCAL_FACT>

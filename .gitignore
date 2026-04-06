@@ -1,0 +1,12 @@
+.env
+.env.*
+*.log
+.DS_Store
+node_modules/
+.tmp/
+openclaw.json
+memory/*.md
+!memory/README.md
+!memory/index/*.json
+archive/
+projects/
